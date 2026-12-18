@@ -1,0 +1,13 @@
+test_evaluation_accounting (test_engine.EngineTests.test_evaluation_accounting) ... ok
+test_guards (test_engine.EngineTests.test_guards) ... ok
+test_monitoring (test_engine.EngineTests.test_monitoring) ... ok
+test_nonterminal_update (test_engine.EngineTests.test_nonterminal_update) ... ok
+test_official_environment (test_engine.EngineTests.test_official_environment) ... ok
+test_repeatable (test_engine.EngineTests.test_repeatable) ... ok
+test_stability (test_engine.EngineTests.test_stability) ... ok
+test_terminal_update (test_engine.EngineTests.test_terminal_update) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.040s
+
+OK

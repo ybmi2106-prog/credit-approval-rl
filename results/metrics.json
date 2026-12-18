@@ -1,0 +1,105 @@
+{
+  "environment": "Blackjack-v1",
+  "backend": "official Gymnasium",
+  "gymnasium_version": "1.2.3",
+  "natural": false,
+  "sab": false,
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "training_episodes": 100000,
+  "evaluation_episodes": 20000,
+  "training_seed": 42,
+  "evaluation_seed_start": 1000042,
+  "alpha": 0.1,
+  "gamma": 1.0,
+  "epsilon_schedule": "linear 1.00 to 0.05 over first 90%, then 0.05",
+  "window": 5000,
+  "first_window": {
+    "mean_reward": -0.4002,
+    "win_rate": 0.2768
+  },
+  "last_window": {
+    "mean_reward": -0.0724,
+    "win_rate": 0.4172
+  },
+  "metrics": {
+    "random": {
+      "episodes": 20000,
+      "wins": 5537,
+      "losses": 13613,
+      "draws": 850,
+      "mean_reward": -0.4038,
+      "win_rate": 0.27685,
+      "loss_rate": 0.68065,
+      "draw_rate": 0.0425,
+      "bust_rate": 0.31065,
+      "hit_rate": 0.4995099284858605
+    },
+    "q_learning": {
+      "episodes": 20000,
+      "wins": 8449,
+      "losses": 9695,
+      "draws": 1856,
+      "mean_reward": -0.0623,
+      "win_rate": 0.42245,
+      "loss_rate": 0.48475,
+      "draw_rate": 0.0928,
+      "bust_rate": 0.22805,
+      "hit_rate": 0.5188993798884423
+    }
+  },
+  "blocks": [
+    {
+      "episode": 10000,
+      "mean_reward": -0.3858,
+      "win_rate": 0.2834
+    },
+    {
+      "episode": 20000,
+      "mean_reward": -0.3259,
+      "win_rate": 0.3137
+    },
+    {
+      "episode": 30000,
+      "mean_reward": -0.3325,
+      "win_rate": 0.3079
+    },
+    {
+      "episode": 40000,
+      "mean_reward": -0.286,
+      "win_rate": 0.3261
+    },
+    {
+      "episode": 50000,
+      "mean_reward": -0.255,
+      "win_rate": 0.3408
+    },
+    {
+      "episode": 60000,
+      "mean_reward": -0.2105,
+      "win_rate": 0.3588
+    },
+    {
+      "episode": 70000,
+      "mean_reward": -0.1797,
+      "win_rate": 0.3709
+    },
+    {
+      "episode": 80000,
+      "mean_reward": -0.1381,
+      "win_rate": 0.3921
+    },
+    {
+      "episode": 90000,
+      "mean_reward": -0.0997,
+      "win_rate": 0.4067
+    },
+    {
+      "episode": 100000,
+      "mean_reward": -0.0757,
+      "win_rate": 0.4163
+    }
+  ],
+  "visited_states": 280,
+  "supported_states": 277
+}
